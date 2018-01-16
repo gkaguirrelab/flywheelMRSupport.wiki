@@ -1,0 +1,19 @@
+Welcome to the flywheelMRSupport wiki!
+
+A disorganized list of facts to start
+
+
+We want to be able to project anatomical and functional volumes between the native and MNI spaces. fmriprep v1.0 uses ANTs v2.20 for registration. Here we describe how to download and compile ANTs v2.20 on your local computer. We will also make available the built binary on DropBox at:
+
+Be sure to install git (http://git-scm.com/downloads) and cmake (http://www.cmake.org/cmake/resources/software.html) if you haven't done so already.
+Once you've done that, navigate to a directory which will contain the ANTs directory. Then "clone" the ANTs repository by typing
+$ git clone https://github.com/stnava/ANTs.git
+That will download the ANTs source code. What I do next is compile and install ANTs in a binary directory in the ANTs directory, i.e.
+$ cd ANTs
+$ mkdir bin
+Then you can configure and install, i.e.
+$ cd bin
+$ ccmake ../
+You can change certain options, for example where to install ANTs. When you're finished, type 'c' for 'configure' and then 'g' for generating the makefile. Typing 'make' at the prompt should then produce the ANTs executables (including downloading and installation of ITK).
+
+(Instructions taken from https://sourceforge.net/p/advants/discussion/840261/thread/18f0a686/)
