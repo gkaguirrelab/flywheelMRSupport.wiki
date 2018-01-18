@@ -19,8 +19,10 @@ You can change certain options, for example where to install ANTs. When you're f
 (Instructions taken from https://sourceforge.net/p/advants/discussion/840261/thread/18f0a686/)
 
 
-* Warping the native T1 image to MNI anatomical space and resolution *
-antsApplyTransforms -d 3 -o outputAnatRezFileName.nii.gz -v 1 -t mySubject_T1w_target-MNI152NLin2009cAsym_warp.h5 -i mySubject_T1w_preproc.nii.gz -r mySubject_T1w_space-MNI152NLin2009cAsym_preproc.nii.gz
+Instructions for warping images using ANTS into MNI space
 
-* Warping the native T1 image to MNI functional space and resolution *
-antsApplyTransforms -d 3 -o outputFuncRezFileName.nii.gz -v 1 -t mySubject_T1w_target-MNI152NLin2009cAsym_warp.h5 -i mySubject_T1w_preproc.nii.gz -r ../func/mySubject_myTaskAcquisition_bold_space-MNI152NLin2009cAsym_brainmask.nii.gz
+Warping the native T1 image to MNI anatomical space and resolution
+* antsApplyTransforms -d 3 -o outputAnatRezFileName.nii.gz -v 1 -t mySubject_T1w_target-MNI152NLin2009cAsym_warp.h5 -i mySubject_T1w_preproc.nii.gz -r mySubject_T1w_space-MNI152NLin2009cAsym_preproc.nii.gz
+
+Warping the native T1 image to MNI functional space and resolution
+* antsApplyTransforms -d 3 -o outputFuncRezFileName.nii.gz -v 1 -t mySubject_T1w_target-MNI152NLin2009cAsym_warp.h5 -i mySubject_T1w_preproc.nii.gz -r ../func/mySubject_myTaskAcquisition_bold_space-MNI152NLin2009cAsym_brainmask.nii.gz
