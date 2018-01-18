@@ -26,3 +26,10 @@ Warping the native T1 image to MNI anatomical space and resolution
 
 Warping the native T1 image to MNI functional space and resolution
 * antsApplyTransforms -d 3 -o outputFuncRezFileName.nii.gz -v 1 -t mySubject_T1w_target-MNI152NLin2009cAsym_warp.h5 -i mySubject_T1w_preproc.nii.gz -r ../func/mySubject_myTaskAcquisition_bold_space-MNI152NLin2009cAsym_brainmask.nii.gz
+
+Adding ANTS to your path on Linux
+Open your bashrc file and add the following lines (~/.bashrc):
+export ANTSPATH=${HOME}/PATH_TO_ANTS_BIN_DIR == where this is the path to the compiled binary directory
+export PATH=${ANTSPATH}:$PATH == Append this the path 
+restart your terminal
+test this by typing which antsRegistration
